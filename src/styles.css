@@ -437,3 +437,70 @@ body{background:#f2f6ff;color:#10244b}
 footer{color:#8291ad}
 footer span{color:#164b9c}
 @media(hover:hover){.module-card:hover,.team-card:hover{border-color:#a9c8fa;box-shadow:0 16px 34px #1454bf1a}}
+
+
+/* SGT orange match-day identity — purposeful color, restrained effects */
+:root{
+  color-scheme:light;
+  font-family:Inter,'DM Sans',Arial,sans-serif;
+  --orange:#f36b21;--orange-dark:#c94b12;--orange-light:#fff0e5;
+  --ink:#24201d;--muted:#77716c;--line:#e9e2dc;
+  --purple:#f36b21;--purple2:#d95618;--yellow:#ffb547;
+}
+body{background:#f6f3ef;color:#24201d}
+.sidebar{background:#211d1a;box-shadow:none}
+.brand-mark{background:#f36b21;color:#fff;box-shadow:none;border-radius:10px}
+.brand span,.side-label,.sidebar-bottom p{color:#c9bdb3}
+.nav-btn{color:#e4d9d0;border-radius:8px}
+.nav-btn:hover{background:#ffffff12}
+.nav-btn.active{background:#f36b21;color:#fff;box-shadow:none}
+.nav-btn.active em{background:#ffffff2b;color:#fff}
+.live-dot,.status-pill i,.live-tag i{background:#f36b21;box-shadow:none}
+.main{color:#24201d}
+.topbar h1,.stat-card strong{color:#24201d}
+.eyebrow{color:#a6532c}
+.status-pill,.live-tag{color:#a94a1b}
+.outline-btn{border-color:#e6d6ca;color:#a94a1b;background:#fff}
+.stats-grid .stat-card,.panel,.auction-toolbar{border-radius:11px;box-shadow:0 2px 8px #3a24120a;border-color:#e9e2dc}
+.stat-card:after{background:#fff0e5}
+.draw-btn,.primary-btn{background:#f36b21;color:#fff;box-shadow:none;border-radius:8px}
+.draw-btn:hover,.primary-btn:hover{background:#d95618;transform:translateY(-1px);box-shadow:none}
+.player-stage{background:#2a211c;border:1px solid #49372b;border-radius:10px}
+.player-stage:after{color:#ffffff08}
+.player-avatar,.mini-avatar,.team-badge{background:#f36b21;color:#fff}
+.role-tag{background:#ffb547;color:#392216}
+.live-tag{border-color:#f2c5a9}
+.bid-btn{background:#f36b21;color:#fff;box-shadow:none}
+.bid-btn:hover:not(:disabled){background:#d95618}
+.sold-btn{background:#287b4b}
+.unsold-btn{background:#a83b2c}
+.text-btn,.select-btn,.queue-footer{color:#b94f1a}
+.count{background:#fff0e5;color:#bd4d18}
+.state.sold{background:#e6f3e9;color:#287b4b}
+.state.unsold{background:#fae9e6;color:#a83b2c}
+.state.available{background:#fff0e5;color:#b94f18}
+.table-scroll thead{background:#f7e9df;color:#754024}
+.table-scroll tbody tr:hover{background:#fff7f1}
+.team-card{background:#fff;border-color:#e9e2dc}
+.purse-bar i{background:#f36b21}
+.history-block p{border-left:3px solid #f36b21;background:#faf6f2}
+.toast{background:#28211c;color:#fff;border:1px solid #f36b21;box-shadow:0 5px 18px #25170e22}
+footer span{color:#b94f18}
+.selection-stage{background:linear-gradient(135deg,#2a211c,#653018 70%,#b94b16);border-color:#f36b21}
+.selection-stage-label,.selection-stage-price{color:#ffd29a}
+.selection-footer .draw-btn{background:#f36b21;color:#fff}
+.sound-toggle[aria-pressed="true"]{border-color:#f2b28d;background:#fff0e5;color:#b94f18}
+.module-card:hover,.team-card:hover{border-color:#e8a47c;box-shadow:0 8px 20px #8f421414}
+button,input,select,textarea{accent-color:#f36b21}
+input:focus,select:focus,textarea:focus{border-color:#ed8b55!important;box-shadow:0 0 0 3px #f36b2118!important;outline:0}
+button:focus-visible{outline:3px solid #f7b080;outline-offset:2px}
+/* Remove decorative AI-style glow, grain and excessive motion */
+.cinema-grain,.cinema-vignette,.cinema-light,.cinema-sparks,.cinema-ball-trail{display:none!important}
+.sgt-cinema{background:#211d1a!important}
+.cinema-ball{filter:none!important;box-shadow:none!important}
+.cinema-impact{display:none!important}
+.cinema-copy h1,.cinema-title-small,.cinema-overline,.cinema-rule,.cinema-bottom{text-shadow:none!important}
+.stat-card:after{display:none}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}

@@ -5,6 +5,13 @@ A responsive cricket auction management desk built with React, TypeScript and Vi
 ## No fake data
 The workspace starts empty. Add the actual teams and participants for your tournament. There are no sample players or preloaded teams.
 
+## Separate management modules
+- **Tournament dashboard:** at-a-glance overview, quick access, player pipeline and recent activity.
+- **Auction room:** random draw, live bidding, SOLD/UNSOLD controls.
+- **Player studio:** individual registration and bulk import.
+- **Team manager:** starting purse, remaining balance and squad count.
+- **Results centre:** sold/unsold register, squad summary, activity log and CSV export.
+
 ## Auction workflow
 1. Register teams and their starting purses.
 2. Add players individually or bulk-import lines in `Name,Role,Base Price` format.

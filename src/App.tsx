@@ -9,13 +9,12 @@ const KEY='sgt-auction-v2';
 const blank:State={teams:[],players:[],activeId:null,bid:0,history:[],lastSale:null};
 const uid=()=>Math.random().toString(36).slice(2,10);
 const money=(n:number)=>'₹'+n.toLocaleString('en-IN');
-const safeNumber=(v:string)=>Math.max(0,Number(v)||0);
 function load():State{try{const raw=localStorage.getItem(KEY);if(!raw)return blank;const saved={...blank,...JSON.parse(raw)} as State;const teams=saved.teams.map(t=>{const spent=Math.max(0,(t.initialPurse||100000)-(t.purse||0));return {...t,initialPurse:100000,purse:Math.max(0,100000-spent)};});const players=saved.players.map(p=>({...p,base:1000}));return {...saved,teams,players};}catch{return blank;}}
 export default function App(){
  const [data,setData]=useState<State>(load);
  const [tab,setTab]=useState<'dashboard'|'auction'|'players'|'teams'|'results'>('dashboard');
- const [teamName,setTeamName]=useState(''),[teamShort,setTeamShort]=useState(''),[teamPurse,setTeamPurse]=useState('100000');
- const [playerName,setPlayerName]=useState(''),[playerRole,setPlayerRole]=useState('Batter'),[playerBase,setPlayerBase]=useState('1000'),[playerPhoto,setPlayerPhoto]=useState('');
+ const [teamName,setTeamName]=useState(''),[teamShort,setTeamShort]=useState('');
+ const [playerName,setPlayerName]=useState(''),[playerRole,setPlayerRole]=useState('Batter'),[playerPhoto,setPlayerPhoto]=useState('');
  const [bulk,setBulk]=useState('');
  const [teamPick,setTeamPick]=useState('');
  const [increment,setIncrement]=useState(500);

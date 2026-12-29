@@ -36,10 +36,14 @@
 .selection-flame{position:absolute;bottom:-95px;width:280px;height:145px;border-radius:50%;background:#ff6a1a;filter:blur(65px);opacity:.48;animation:flamePulse 1.1s ease-in-out infinite alternate}
 .selection-list-head{display:flex;justify-content:space-between;align-items:center;color:#5b2c9f;font-size:10px;letter-spacing:1px;margin-bottom:10px}
 .selection-list-head span{color:#998eaa;font-size:9px}
-.selection-player-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-height:290px;overflow:auto;padding:2px 3px 8px}
-.selection-player{display:flex;align-items:center;gap:9px;min-width:0;padding:10px;border:1px solid #eee8f4;border-radius:10px;background:#fff;transition:.18s}
+.selection-player-grid{display:flex;align-items:stretch;gap:10px;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:8px 3px 14px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#d9a27d #f8eee7}
+.selection-player{display:flex;align-items:center;gap:9px;flex:0 0 220px;min-width:0;padding:12px;border:1px solid #eee0d5;border-radius:10px;background:#fff;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;scroll-snap-align:center}
 .selection-player:not(.is-unavailable):hover{border-color:#d6b56a;transform:translateY(-2px);box-shadow:0 6px 16px #5a35130c}
 .selection-player.is-unavailable{opacity:.55;background:#f7f5f8}
+.selection-player.lottery-card{animation:lotteryCardEnter .48s cubic-bezier(.2,.8,.2,1) both}
+.selection-player.is-draw-preview{border:2px solid #f36b21;background:linear-gradient(145deg,#fff3e9,#fff);box-shadow:0 0 0 3px #f36b2120,0 10px 24px #a94a1b20;transform:translateY(-5px) scale(1.025)}
+.selection-player.is-draw-preview .selection-player-avatar{background:#f36b21;color:#fff}
+@keyframes lotteryCardEnter{0%{opacity:0;transform:translateY(24px) rotateX(18deg) scale(.92)}65%{opacity:1;transform:translateY(-4px) rotateX(0) scale(1.02)}100%{opacity:1;transform:translateY(0) rotateX(0) scale(1)}}
 .selection-player-number{font:800 9px 'DM Mono',monospace;color:#b1a5bd}
 .selection-player-avatar{width:34px;height:34px;flex-shrink:0;border-radius:10px;display:grid;place-items:center;background:#f4e9d2;color:#69401d;font:900 11px Outfit,sans-serif}
 .selection-player-info{min-width:0;flex:1}

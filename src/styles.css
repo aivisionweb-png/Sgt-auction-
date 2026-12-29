@@ -504,3 +504,20 @@ button:focus-visible{outline:3px solid #f7b080;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+
+/* Team squad roster */
+.team-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;align-items:start}
+.team-card{align-items:flex-start;padding:18px;gap:12px}
+.team-card-main{min-width:0;flex:1}
+.team-squad{margin-top:16px;padding-top:13px;border-top:1px solid #eee2d8}
+.team-squad-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.team-squad-heading>b{font-size:10px;letter-spacing:1.3px;color:#a6532c}
+.team-squad-heading>span{font-size:11px;color:#81766e}
+.team-squad-player{display:flex;align-items:center;gap:9px;padding:8px 0;border-bottom:1px solid #f1ebe6}
+.team-squad-avatar{width:30px;height:30px;flex:0 0 30px;border-radius:50%;display:grid;place-items:center;background:#fff0e5;color:#b94f18;font-size:10px;font-weight:800}
+.team-squad-name{display:flex;flex:1;min-width:0;flex-direction:column;gap:2px}
+.team-squad-name>b{font-size:12px;color:#302720;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.team-squad-name>small{font-size:10px;color:#8a7d73}
+.team-squad-player>strong{font-size:11px;color:#287b4b;white-space:nowrap}
+.team-squad-empty{margin:0;padding:12px;border-radius:7px;background:#faf6f2;color:#8a7d73;font-size:11px;line-height:1.5}

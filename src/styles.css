@@ -114,3 +114,113 @@
 @keyframes sgtLogoPop{0%{opacity:0;transform:rotate(-16deg) scale(.65)}75%{transform:rotate(4deg) scale(1.08)}100%{opacity:1;transform:rotate(0) scale(1)}}
 @keyframes sgtNavEnter{from{opacity:0;transform:translateX(-9px)}to{opacity:1;transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.app-shell,.sidebar,.main,.topbar,.stats-grid .stat-card,.panel,.dashboard-hero,.dashboard-quick,.auction-toolbar,.brand-mark,.nav-btn{animation:none!important;transition:none!important}.stat-card:hover,.module-card:hover{transform:none}}
+
+
+/* SGT Box Tournament identity: navy, electric blue and energetic orange */
+:root{--purple:#173b75;--purple2:#2563eb;--yellow:#ff963f;--ink:#101d35;--muted:#71809a;--line:#e1e8f2;color:#14213a;background:#f3f6fc}
+body{background:#f3f6fc;color:#14213a}
+.sidebar{background:linear-gradient(180deg,#10264b 0%,#0b1730 100%);box-shadow:8px 0 30px #0c1c3820}
+.brand-mark{background:linear-gradient(135deg,#ffb45e,#ff783d);color:#12264a}
+.brand span,.sidebar-bottom p{color:#aebdd6}
+.side-label{color:#8fa6c9}
+.nav-btn{color:#c4d2e8}
+.nav-btn.active{background:linear-gradient(110deg,#ffb45e,#ff873d);color:#10264b;box-shadow:0 7px 20px #ff8b3d35}
+.nav-btn.active em{background:#16345f;color:#fff}
+.live-dot,.status-pill i,.live-tag i{background:#27c995;box-shadow:0 0 10px #27c99577}
+.version{color:#8299bd}
+.main{background:radial-gradient(ellipse at 92% 2%,#ffb45e25 0,transparent 28%),radial-gradient(ellipse at 8% 38%,#8bb7ff24 0,transparent 26%)}
+.topbar h1,.panel h2,.section-heading h2{color:#14213a}
+.eyebrow{color:#7185a6}
+.status-pill,.live-tag{color:#2457a5}
+.outline-btn{border-color:#d5dfed;color:#1d4d91;background:#fff}
+.outline-btn:hover,.secondary-btn:hover{border-color:#77a5ed;background:#edf4ff}
+.stat-card,.panel{border-color:#e1e8f2;box-shadow:0 7px 24px #1a34540a}
+.stat-card strong{color:#14213a}
+.stat-card:after{background:#e7efff}
+.auction-toolbar{border-color:#e1e8f2}
+.draw-btn,.sold-btn{background:linear-gradient(110deg,#ffb45e,#ff853e);color:#17294a;box-shadow:0 6px 16px #ff8b3d30}
+.draw-btn:hover{box-shadow:0 9px 22px #ff8b3d45}
+.bid-btn,.primary-btn{background:linear-gradient(110deg,#1d4ed8,#2879e8);color:white}
+.bid-btn span{color:#ffbd78}
+.player-stage{background:radial-gradient(circle at 85% 10%,#ff9a4438,transparent 30%),linear-gradient(115deg,#10264b,#174b8c 70%,#126d83)}
+.player-avatar,.mini-avatar{background:linear-gradient(135deg,#ffbd78,#ff873d);color:#17345e}
+.role-tag{background:#ffb45e;color:#17294a}
+.current-bid strong{color:#ffb45e}
+.empty-symbol{color:#1d4ed8;background:#e8f0ff}
+.select-btn,.text-btn{color:#245fc0}
+.count{color:#2457a5;background:#eaf1ff}
+.queue-footer{background:#edf4ff;color:#2457a5}
+.team-badge,.pipeline-avatar{background:linear-gradient(135deg,#e7efff,#fff0df);color:#2457a5}
+.purse-bar i{background:linear-gradient(90deg,#2879e8,#19b8a5,#ff9b49)}
+.dashboard-hero{background:radial-gradient(circle at 78% 40%,#ffb45e38,transparent 27%),linear-gradient(112deg,#10264b 0%,#174b8c 57%,#117487 100%)}
+.hero-kicker{color:#ffc17f}
+.hero-copy h2 em{color:#ffb45e}
+.hero-copy p{color:#d5e2f6}
+.hero-primary{background:linear-gradient(110deg,#ffbd78,#ff873d);color:#152b50}
+.hero-secondary{background:#ffffff14;border-color:#ffffff50}
+.orbit-ball{background:linear-gradient(135deg,#ffbd78,#ff873d);color:#16345f}
+.orbit-ring{border-color:#ffffff40}
+.ring-two{border-color:#ffb45e99}
+.orbit-star{color:#ffc17f}
+.module-card{border-color:#e1e8f2;box-shadow:0 6px 20px #1834580a}
+.module-card:hover{border-color:#9bb9e9;box-shadow:0 12px 26px #18345818}
+.module-card b{color:#172945}
+.module-card i{color:#245fc0}
+.module-card:nth-child(1) .module-icon{background:#fff0df;color:#c56a19}
+.module-card:nth-child(2) .module-icon{background:#e8efff;color:#245fc0}
+.module-card:nth-child(3) .module-icon{background:#ddf7f1;color:#138b78}
+.module-card:nth-child(4) .module-icon{background:#ffe8e2;color:#d45c45}
+.pipeline-avatar{background:#e8efff;color:#245fc0}
+.pipeline-row strong{color:#172945}
+.pipeline-row button{background:#edf4ff;color:#245fc0}
+.timeline-dot{background:#ff963f;box-shadow:0 0 0 4px #fff0df}
+.dashboard-note{background:linear-gradient(110deg,#fff4e6,#edf5ff);border-color:#f2d7b8}
+.dashboard-note>span{color:#e27a28}
+.dashboard-note b{color:#18345a}
+.dashboard-note small{color:#667b9b}
+.fixed-value{background:#fff4e8;border-color:#f3d3b2;color:#78451d}
+.selection-backdrop{background:#07152be0}
+.selection-modal{border-color:#f4c18e}
+.selection-head h2{color:#172945}
+.selection-list-head{color:#245fc0}
+.selection-stage{background:radial-gradient(ellipse at 50% 120%,#ff9d25 0%,#a73a17 20%,transparent 52%),linear-gradient(115deg,#10264b,#174b8c 55%,#0b1c38)}
+.selection-player-avatar{background:#e8efff;color:#245fc0}
+.selection-footer .draw-btn{background:linear-gradient(110deg,#ffbd78,#ff873d)}
+/* Full-screen opening sequence */
+.app-shell-intro-hidden{display:none}
+.sgt-intro{position:fixed;inset:0;z-index:1000;overflow:hidden;min-height:100svh;background:radial-gradient(ellipse at 50% 46%,#1d4d87 0%,#10284c 40%,#08152b 78%);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,4vw,54px);isolation:isolate;animation:introReveal .65s ease both}
+.sgt-intro:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 0 48%,#ffffff08 48.1% 48.3%,transparent 48.4%),linear-gradient(25deg,transparent 0 68%,#ff9b4330 68.1% 68.3%,transparent 68.4%);pointer-events:none}
+.intro-grid-lines{position:absolute;inset:0;z-index:-1;opacity:.16;background-image:linear-gradient(#9fc5ff24 1px,transparent 1px),linear-gradient(90deg,#9fc5ff24 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.intro-glow{position:absolute;z-index:-1;border-radius:50%;filter:blur(4px);pointer-events:none}
+.intro-glow-one{width:360px;height:360px;background:#1e70d650;top:15%;left:-170px;animation:introFloat 7s ease-in-out infinite alternate}
+.intro-glow-two{width:420px;height:420px;background:#ff813b28;right:-180px;bottom:-200px;animation:introFloat 8s ease-in-out infinite alternate-reverse}
+.intro-topline,.intro-footer{display:flex;align-items:center;gap:13px;font-size:10px;font-weight:900;letter-spacing:2px;color:#d5e3f8}
+.intro-brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#ffbd78,#ff873d);color:#12284c;font:950 14px Outfit;letter-spacing:-1px;box-shadow:0 8px 25px #ff8a3d45}
+.intro-season{margin-left:auto;color:#ffb978}
+.intro-content{position:relative;z-index:2;text-align:center;margin:auto;max-width:900px;padding:35px 0 48px;animation:introContent .9s .15s both}
+.intro-pretitle{display:flex;align-items:center;justify-content:center;gap:12px;color:#ffbd78;font-size:9px;letter-spacing:3px;font-weight:900}
+.intro-pretitle i,.intro-divider span{height:1px;width:42px;background:linear-gradient(90deg,transparent,#ffad65)}
+.intro-pretitle i:last-child,.intro-divider span:last-child{transform:rotate(180deg)}
+.intro-emblem{width:76px;height:76px;margin:24px auto 15px;border:1px solid #ffffff38;border-radius:24px;background:linear-gradient(145deg,#ffffff1a,#ffffff05);box-shadow:0 15px 45px #030c1d77;display:flex;align-items:center;justify-content:center;gap:2px;transform:rotate(-7deg);animation:introBadge 1s .3s cubic-bezier(.2,1.4,.4,1) both}
+.intro-emblem span{font-size:25px}.intro-emblem b{font:950 19px Outfit;color:#ffbd78}
+.intro-class-label{font-size:9px;letter-spacing:3px;color:#a9c4e9;font-weight:900;margin:0 0 12px}
+.intro-content h1{font:950 clamp(42px,8.5vw,96px)/.88 Outfit,sans-serif;letter-spacing:-4px;margin:0;color:#fff;text-shadow:0 10px 40px #030d24a0}
+.intro-content h1 em{font-style:normal;color:#ff9b51;text-shadow:0 0 35px #ff8b3d35}
+.intro-divider{display:flex;align-items:center;justify-content:center;gap:16px;margin:24px auto 15px}
+.intro-divider span{width:min(12vw,105px)}
+.intro-divider b{font-size:12px;letter-spacing:4px;color:#ffca91}
+.intro-description{font-size:13px;line-height:1.8;color:#c3d4ec;margin:0}
+.intro-enter{margin-top:27px;border:0;border-radius:9px;padding:15px 25px;background:linear-gradient(110deg,#ffc27e,#ff843e);color:#10264b;font-size:10px;font-weight:950;letter-spacing:1.2px;box-shadow:0 8px 28px #ff843e38;transition:transform .2s,box-shadow .2s}
+.intro-enter:hover{transform:translateY(-3px);box-shadow:0 13px 34px #ff843e66}
+.intro-enter span{margin-left:22px;font-size:16px}
+.intro-footer{font-size:8px;letter-spacing:1.7px;color:#8fa9ce}
+.intro-footer-right{margin-left:auto;color:#ffb978}
+.intro-side-stamp{position:absolute;right:22px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%);font-size:8px;letter-spacing:3px;color:#7393bd}
+.sgt-intro-exit{animation:introExit .55s ease forwards;pointer-events:none}
+@keyframes introReveal{from{opacity:0}to{opacity:1}}
+@keyframes introContent{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes introBadge{0%{opacity:0;transform:rotate(-22deg) scale(.5)}75%{transform:rotate(5deg) scale(1.08)}100%{opacity:1;transform:rotate(-7deg) scale(1)}}
+@keyframes introFloat{from{transform:translate3d(0,-15px,0) scale(.9)}to{transform:translate3d(35px,25px,0) scale(1.15)}}
+@keyframes introExit{to{opacity:0;transform:scale(1.035);visibility:hidden}}
+@media(max-width:640px){.sgt-intro{padding:20px}.intro-content h1{letter-spacing:-2px}.intro-side-stamp{display:none}.intro-topline{font-size:8px;letter-spacing:1.3px}.intro-footer{font-size:7px;letter-spacing:1px}.intro-emblem{width:66px;height:66px}}
+@media(prefers-reduced-motion:reduce){.sgt-intro,.intro-content,.intro-emblem,.intro-glow-one,.intro-glow-two{animation:none!important}.intro-enter{transition:none}}

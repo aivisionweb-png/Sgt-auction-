@@ -1,31 +1,31 @@
-# SGT Cricket Auction
+# SGT Cricket Auction Software
 
-A responsive, browser-based cricket auction desk built with React, TypeScript and Vite.
+A responsive cricket auction management desk built with React, TypeScript and Vite.
 
 ## No fake data
-The app starts completely empty. It does not preload invented teams or players. Register the actual tournament teams and participants before running the auction.
+The workspace starts empty. Add the actual teams and participants for your tournament. There are no sample players or preloaded teams.
 
-## Features
-- Register teams with a configurable starting purse.
-- Add players with role and base price.
-- Live bidding with configurable increments.
-- Award players as SOLD to a selected team, with purse validation and automatic deduction.
-- Mark players UNSOLD.
-- Player pool, sold-player results, team purse tracker and auction activity log.
-- Automatically saves data in the current browser using localStorage.
-- Responsive desktop and mobile layout.
+## Auction workflow
+1. Register teams and their starting purses.
+2. Add players individually or bulk-import lines in `Name,Role,Base Price` format.
+3. Use **Random Player Draw** to select one available player without repeating players already sold or marked unsold.
+4. Raise bids using the chosen increment.
+5. Select the winning team and mark SOLD. The team's purse is checked and deducted automatically.
+6. Mark UNSOLD and optionally return an unsold player to the auction later.
+7. Review team purse standings, sold squads, unsold players and auction activity. Export results to CSV.
 
-## Run locally
-Requires Node.js 18 or newer.
+## Run
+Requires Node.js 18+.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Create a production build with `npm run build`; preview it with `npm run preview`.
+Production build: `npm run build`; preview: `npm run preview`.
 
-## Data & deployment
-Auction data is stored locally in the browser where the app is opened. It is not a multi-device live-sync system and does not have accounts or a server database. Use the same browser/device for the auction.
+## Storage and limitations
+Data is saved in localStorage in the browser/device used to operate the auction. This version is a single-device control desk: it does not provide multi-device real-time synchronization, user accounts, or a cloud database. Keep the auction on the same browser/device and export CSV backups regularly.
 
-Deploy by importing this repository into Vercel or Netlify. Build command: `npm run build`. Output directory: `dist`.
+## Deploy
+Import the repository into Vercel or Netlify. Build command: `npm run build`. Output directory: `dist`.

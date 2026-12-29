@@ -13,7 +13,7 @@ function load():State{try{const raw=localStorage.getItem(KEY);if(!raw)return bla
 export default function App(){
  const [data,setData]=useState<State>(load);
  const [introComplete,setIntroComplete]=useState(false);
- useEffect(()=>{const timer=window.setTimeout(()=>setIntroComplete(true),8500);return()=>window.clearTimeout(timer)},[]);
+ useEffect(()=>{const timer=window.setTimeout(()=>setIntroComplete(true),6000);return()=>window.clearTimeout(timer)},[]);
  const [tab,setTab]=useState<'dashboard'|'auction'|'players'|'teams'|'results'>('dashboard');
  const [teamName,setTeamName]=useState(''),[teamShort,setTeamShort]=useState('');
  const [playerName,setPlayerName]=useState(''),[playerRole,setPlayerRole]=useState('Batter'),[playerPhoto,setPlayerPhoto]=useState('');

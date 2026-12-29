@@ -13,6 +13,7 @@ function load():State{try{const raw=localStorage.getItem(KEY);if(!raw)return bla
 export default function App(){
  const [data,setData]=useState<State>(load);
  const [introComplete,setIntroComplete]=useState(false);
+ useEffect(()=>{const timer=window.setTimeout(()=>setIntroComplete(true),8500);return()=>window.clearTimeout(timer)},[]);
  const [tab,setTab]=useState<'dashboard'|'auction'|'players'|'teams'|'results'>('dashboard');
  const [teamName,setTeamName]=useState(''),[teamShort,setTeamShort]=useState('');
  const [playerName,setPlayerName]=useState(''),[playerRole,setPlayerRole]=useState('Batter'),[playerPhoto,setPlayerPhoto]=useState('');
@@ -48,11 +49,12 @@ export default function App(){
  const reset=()=>{if(!confirmReset){setConfirmReset(true);return;}setData(blank);setConfirmReset(false);flash('Auction data cleared from this browser.');};
  const nav=[['dashboard','Dashboard','⌂'],['auction','Auction room','◈'],['players','Player pool','♟'],['teams','Teams & purse','▦'],['results','Results & squads','↗']] as const;
  const maxBidTeam=active?data.teams.filter(t=>t.purse>=data.bid):[];
- return <><div className={"sgt-intro "+(introComplete?"sgt-intro-exit":"")} aria-hidden={introComplete}>
-  <div className="intro-grid-lines"/><div className="intro-glow intro-glow-one"/><div className="intro-glow intro-glow-two"/>
-  <div className="intro-topline"><span className="intro-brand-mark">SGT</span><span>SGT TUITION CLASSES</span><span className="intro-season">PRESENTS</span></div>
-  <div className="intro-content"><div className="intro-pretitle"><i/> LEARN · PLAY · COMPETE <i/></div><div className="intro-emblem"><span>🏏</span><b>SGT</b></div><p className="intro-class-label">THE ULTIMATE CLASSROOM SHOWDOWN</p><h1>SGT BOX<br/><em>TOURNAMENT</em></h1><div className="intro-divider"><span/><b>STUDY WITH FUN</b><span/></div><p className="intro-description">Where learning meets the game.<br/>Bring your team. Build your squad. Own the auction.</p><button className="intro-enter" onClick={()=>setIntroComplete(true)}>ENTER TOURNAMENT <span>↗</span></button></div>
-  <div className="intro-footer"><span>KNOWLEDGE IS THE REAL POWER</span><span className="intro-footer-right">SGT · BOX TOURNAMENT</span></div><div className="intro-side-stamp">PLAY SMART / BID SMART</div>
+ return <><div className={"sgt-cinema "+(introComplete?"sgt-cinema-exit":"")} aria-hidden={introComplete}>
+  <div className="cinema-grain"/><div className="cinema-vignette"/><div className="cinema-light cinema-light-a"/><div className="cinema-light cinema-light-b"/>
+  <div className="cinema-top"><span className="cinema-monogram">SGT</span><span>SGT TUITION CLASSES</span><button onClick={()=>setIntroComplete(true)}>SKIP INTRO ↗</button></div>
+  <div className="cinema-ball-trail"/><div className="cinema-ball"><span/></div><div className="cinema-impact"/><div className="cinema-sparks">{Array.from({length:18},(_,i)=><i key={i} style={{"--spark":i} as React.CSSProperties}/>)}</div>
+  <div className="cinema-copy"><p className="cinema-overline">PRESENTS · LEARN · PLAY · COMPETE</p><div className="cinema-title-small">STUDY WITH FUN</div><h1><span>SGT BOX</span><em>TOURNAMENT</em></h1><div className="cinema-rule"><i/><b>THE CLASSROOM. THE CRICKET. THE GLORY.</b><i/></div></div>
+  <div className="cinema-bottom"><span>KNOWLEDGE IS THE REAL POWER</span><span>SEASON 01 · AUCTION EDITION</span></div>
  </div><div className={"app-shell "+(!introComplete?"app-shell-intro-hidden":"")}>
   <aside className="sidebar"><div className="brand"><div className="brand-mark">SGT</div><div><b>SGT AUCTION</b><span>CRICKET TOURNAMENT</span></div></div><div className="side-label">MANAGEMENT</div>{nav.map(([key,label,ico])=><button key={key} className={'nav-btn '+(tab===key?'active':'')} onClick={()=>setTab(key)}><span className="nav-icon">{ico}</span>{label}{key==='players'&&<em>{data.players.length}</em>}</button>)}<div className="sidebar-bottom"><div className="live-dot"/> AUCTION CONTROL DESK<p>Private local workspace. Your tournament data stays in this browser.</p><span className="version">SGT SOFTWARE · v2.0</span></div></aside>
   <main className="main"><header className="topbar"><div><div className="eyebrow">SGT · TOURNAMENT OPERATIONS</div><h1>{({dashboard:'Tournament dashboard',auction:'Auction room',players:'Player management',teams:'Team management',results:'Auction centre'})[tab]}</h1><p className="subtitle">A smarter, fairer way to run your cricket auction.</p></div><div className="top-actions"><span className="status-pill"><i/> SYSTEM READY</span><button className="outline-btn" onClick={exportResults}>↓ Export CSV</button></div></header>

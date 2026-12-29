@@ -52,7 +52,7 @@ export default function App(){
  return <><div className={"sgt-cinema "+(introComplete?"sgt-cinema-exit":"")} aria-hidden={introComplete}>
   <div className="cinema-grain"/><div className="cinema-vignette"/><div className="cinema-light cinema-light-a"/><div className="cinema-light cinema-light-b"/>
   <div className="cinema-top"><span className="cinema-monogram">SGT</span><span>SGT TUITION CLASSES</span><button onClick={()=>setIntroComplete(true)}>SKIP INTRO ↗</button></div>
-  <div className="cinema-ball-trail"/><div className="cinema-ball"><span/></div><div className="cinema-impact"/><div className="cinema-sparks">{Array.from({length:18},(_,i)=><i key={i} style={{"--spark":i} as React.CSSProperties}/>)}</div>
+  <div className="cinema-ball-trail"/><div className="cinema-ball"><span/></div><div className="cinema-impact"/><div className="cinema-sparks">{Array.from({length:18},(_,i)=><i key={i} style={{"--spark":i} as any}/>)}</div>
   <div className="cinema-copy"><p className="cinema-overline">PRESENTS · LEARN · PLAY · COMPETE</p><div className="cinema-title-small">STUDY WITH FUN</div><h1><span>SGT BOX</span><em>TOURNAMENT</em></h1><div className="cinema-rule"><i/><b>THE CLASSROOM. THE CRICKET. THE GLORY.</b><i/></div></div>
   <div className="cinema-bottom"><span>KNOWLEDGE IS THE REAL POWER</span><span>SEASON 01 · AUCTION EDITION</span></div>
  </div><div className={"app-shell "+(!introComplete?"app-shell-intro-hidden":"")}>

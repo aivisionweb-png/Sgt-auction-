@@ -267,3 +267,81 @@ body{background:#f3f6fc;color:#14213a}
 @keyframes cinemaExit{to{opacity:0;transform:scale(1.06);visibility:hidden}}
 @media(max-width:640px){.cinema-top,.cinema-bottom{left:18px;right:18px}.cinema-top{font-size:8px;letter-spacing:1.4px}.cinema-bottom{font-size:6px;letter-spacing:1px}.cinema-copy h1{letter-spacing:-.05em}.cinema-rule{font-size:6px;letter-spacing:1.2px}.cinema-overline{letter-spacing:2px}}
 @media(prefers-reduced-motion:reduce){.cinema-ball,.cinema-ball-trail,.cinema-impact,.cinema-sparks i,.cinema-copy,.cinema-overline,.cinema-light{animation:none!important}.cinema-copy,.cinema-overline{opacity:1}}
+
+
+/* Premium interaction layer — SGT Tournament */
+.app-shell{animation:sgtAppIn .65s cubic-bezier(.2,.75,.25,1) both}
+.sidebar{position:relative;isolation:isolate;overflow:hidden}
+.sidebar:after{content:"";position:absolute;z-index:-1;inset:-45% -80%;background:linear-gradient(110deg,transparent 43%,#ffffff0a 49%,#ffffff16 50%,transparent 56%);transform:translateX(-70%) rotate(12deg);animation:sidebarSheen 11s ease-in-out infinite}
+.brand-mark{transition:transform .35s cubic-bezier(.2,1.5,.4,1),box-shadow .3s}
+.brand:hover .brand-mark{transform:rotate(-9deg) scale(1.09);box-shadow:0 8px 28px #ff963f70}
+.nav-btn{position:relative;overflow:hidden;transition:transform .22s cubic-bezier(.2,.8,.2,1),background .22s,box-shadow .22s}
+.nav-btn:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent,#ffffff22,transparent);transform:translateX(-120%);transition:transform .55s}
+.nav-btn:hover{transform:translateX(4px)}
+.nav-btn:hover:before{transform:translateX(120%)}
+.nav-btn.active{transform:translateX(3px)}
+.main{position:relative;isolation:isolate}
+.main:before{content:"";position:fixed;z-index:-1;right:-14vw;top:-25vh;width:48vw;height:48vw;max-width:720px;max-height:720px;border-radius:50%;background:radial-gradient(circle,#ff9b3d0d,transparent 68%);pointer-events:none;animation:ambientFloat 13s ease-in-out infinite alternate}
+.topbar{animation:sgtRise .65s .05s both}
+.stats-grid .stat-card{animation:sgtRise .55s both;transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .28s}
+.stats-grid .stat-card:nth-child(1){animation-delay:.08s}.stats-grid .stat-card:nth-child(2){animation-delay:.15s}.stats-grid .stat-card:nth-child(3){animation-delay:.22s}.stats-grid .stat-card:nth-child(4){animation-delay:.29s}
+.stat-card:hover{transform:translateY(-6px);box-shadow:0 16px 36px #10264b18;border-color:#b7c9e5}
+.stat-card:after{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.stat-card:hover:after{transform:scale(1.8);opacity:.75}
+.dashboard-grid,.auction-layout,.content-grid,.team-cards,.results-layout{animation:sgtRise .55s .12s both}
+.panel,.module-card,.team-card{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
+.panel:hover{box-shadow:0 12px 32px #10264b0d}
+.module-card:hover,.team-card:hover{transform:translateY(-5px);box-shadow:0 15px 30px #10264b17}
+.module-icon{transition:transform .3s cubic-bezier(.2,1.5,.4,1)}
+.module-card:hover .module-icon{transform:rotate(-8deg) scale(1.12)}
+button:not(.nav-btn):not(.cinema-top button){transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .22s,background-color .22s,border-color .22s}
+button:not(:disabled):active{transform:scale(.97)}
+.draw-btn,.primary-btn,.bid-btn,.sold-btn,.hero-primary{position:relative;overflow:hidden;isolation:isolate}
+.draw-btn:after,.primary-btn:after,.bid-btn:after,.sold-btn:after,.hero-primary:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(110deg,transparent 20%,#ffffff55 48%,transparent 70%);transform:translateX(-130%);transition:transform .65s}
+.draw-btn:hover:after,.primary-btn:hover:after,.bid-btn:hover:after,.sold-btn:hover:after,.hero-primary:hover:after{transform:translateX(130%)}
+.draw-btn:hover,.primary-btn:hover,.bid-btn:hover,.sold-btn:hover,.hero-primary:hover{transform:translateY(-2px);filter:saturate(1.12)}
+.outline-btn:hover,.secondary-btn:hover,.text-btn:hover,.select-btn:hover{transform:translateY(-2px)}
+input,select,textarea{transition:border-color .2s,box-shadow .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#4e8de0!important;box-shadow:0 0 0 4px #3b82f61b!important}
+.table-scroll tbody tr{transition:background .18s,transform .18s}
+.table-scroll tbody tr:hover{background:#eaf2ff80;transform:translateX(2px)}
+.queue-item,.pipeline-row,.timeline-row{transition:background .2s,transform .2s}
+.queue-item:hover,.pipeline-row:hover,.timeline-row:hover{background:#eaf2ff70;transform:translateX(3px)}
+.player-stage{isolation:isolate;box-shadow:inset 0 1px #ffffff1c}
+.player-stage:before{content:"";position:absolute;inset:-80% -20%;z-index:-1;background:linear-gradient(115deg,transparent 42%,#ffffff16 49%,transparent 56%);transform:translateX(-70%) rotate(12deg);animation:stageSheen 7s ease-in-out infinite}
+.player-stage:after{animation:watermarkFloat 8s ease-in-out infinite alternate}
+.player-avatar,.player-photo{transition:transform .4s cubic-bezier(.2,1.4,.4,1),box-shadow .3s}
+.player-stage:hover .player-avatar,.player-stage:hover .player-photo{transform:rotate(-4deg) scale(1.06);box-shadow:0 10px 25px #020b2440}
+.player-reveal{animation:playerSpotlight .7s cubic-bezier(.2,.8,.2,1)}
+.fire-burst{filter:drop-shadow(0 0 15px #ff9c43)}
+.selection-modal{animation:modalPop .38s cubic-bezier(.16,1,.3,1) both}
+.selection-backdrop{backdrop-filter:blur(9px);animation:backdropIn .25s ease both}
+.toast{animation:toastIn .35s cubic-bezier(.16,1,.3,1) both}
+.dashboard-hero{position:relative;overflow:hidden;isolation:isolate}
+.dashboard-hero:after{content:"";position:absolute;inset:-80% -25%;z-index:-1;background:linear-gradient(115deg,transparent 43%,#ffffff12 50%,transparent 57%);transform:translateX(-80%) rotate(10deg);animation:heroSheen 9s ease-in-out infinite}
+.hero-orbit{animation:orbitDrift 7s ease-in-out infinite alternate}
+.orbit-ball{animation:ballBob 3.6s ease-in-out infinite}
+.orbit-ring.ring-one{animation:ringRotate 20s linear infinite}
+.orbit-ring.ring-two{animation:ringRotate 28s linear infinite reverse}
+.orbit-star{animation:starPulse 2.4s ease-in-out infinite alternate}
+.orbit-star.star-b{animation-delay:.8s}
+footer{animation:sgtFade .8s .3s both}
+:focus-visible{outline:3px solid #ff9b49!important;outline-offset:3px}
+@keyframes sgtAppIn{from{opacity:0}to{opacity:1}}
+@keyframes sgtRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sgtFade{from{opacity:0}to{opacity:1}}
+@keyframes sidebarSheen{0%,65%{transform:translateX(-70%) rotate(12deg)}85%,100%{transform:translateX(70%) rotate(12deg)}}
+@keyframes ambientFloat{from{transform:translate(-2vw,0) scale(.9)}to{transform:translate(2vw,3vh) scale(1.1)}}
+@keyframes stageSheen{0%,55%{transform:translateX(-70%) rotate(12deg)}85%,100%{transform:translateX(70%) rotate(12deg)}}
+@keyframes watermarkFloat{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+@keyframes playerSpotlight{0%{filter:brightness(1)}35%{filter:brightness(1.35)}100%{filter:brightness(1)}}
+@keyframes modalPop{from{opacity:0;transform:translateY(22px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes backdropIn{from{opacity:0}to{opacity:1}}
+@keyframes toastIn{from{opacity:0;transform:translateY(-10px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes heroSheen{0%,60%{transform:translateX(-80%) rotate(10deg)}90%,100%{transform:translateX(80%) rotate(10deg)}}
+@keyframes orbitDrift{from{transform:translateY(-5px)}to{transform:translateY(8px)}}
+@keyframes ballBob{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-9px) rotate(8deg)}}
+@keyframes ringRotate{to{transform:rotate(360deg)}}
+@keyframes starPulse{from{opacity:.45;transform:scale(.85)}to{opacity:1;transform:scale(1.15)}}
+@media(hover:none){.stat-card:hover,.module-card:hover,.team-card:hover,.panel:hover{transform:none;box-shadow:initial}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

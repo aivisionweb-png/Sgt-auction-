@@ -66,3 +66,51 @@
 @keyframes fireReveal{0%{opacity:0;transform:scale(.7)}35%{opacity:1}100%{opacity:.1;transform:scale(1.15)}}
 @keyframes sparkRise{0%{transform:translateY(0) scale(.4);opacity:0}20%{opacity:1}100%{transform:translateY(-180px) scale(1.5);opacity:0}}
 @media(max-width:700px){.selection-modal{padding:16px}.selection-head h2{font-size:22px}.selection-player-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-height:260px}.selection-footer{align-items:stretch;flex-direction:column}.selection-footer .draw-btn{width:100%}.auction-toolbar-actions{width:100%;flex-direction:column}.auction-toolbar-actions>*{width:100%}.fixed-value{font-size:16px}}
+
+/* Vibrant SGT welcome + page-load motion */
+.app-shell{animation:sgtPageEnter .85s cubic-bezier(.2,.75,.25,1) both}
+.sidebar{animation:sgtSidebarEnter .75s cubic-bezier(.2,.75,.25,1) both}
+.main{animation:sgtMainEnter .9s .08s cubic-bezier(.2,.75,.25,1) both}
+.topbar{animation:sgtHeaderEnter .75s .18s ease both}
+.stats-grid .stat-card{animation:sgtCardEnter .65s cubic-bezier(.2,.75,.25,1) both}
+.stats-grid .stat-card:nth-child(1){animation-delay:.12s}
+.stats-grid .stat-card:nth-child(2){animation-delay:.2s}
+.stats-grid .stat-card:nth-child(3){animation-delay:.28s}
+.stats-grid .stat-card:nth-child(4){animation-delay:.36s}
+.panel,.dashboard-hero,.dashboard-quick,.auction-toolbar{animation:sgtSectionEnter .7s .24s cubic-bezier(.2,.75,.25,1) both}
+.brand-mark{animation:sgtLogoPop .8s .25s cubic-bezier(.2,1.4,.4,1) both}
+.nav-btn{animation:sgtNavEnter .45s ease both}
+.nav-btn:nth-of-type(1){animation-delay:.12s}.nav-btn:nth-of-type(2){animation-delay:.17s}.nav-btn:nth-of-type(3){animation-delay:.22s}.nav-btn:nth-of-type(4){animation-delay:.27s}.nav-btn:nth-of-type(5){animation-delay:.32s}
+:root{--accent-teal:#16b8a6;--accent-coral:#ff796c;--accent-blue:#568cff;--accent-orange:#ff9f43}
+.main{background:radial-gradient(ellipse at 92% 2%,#ffe5ad45 0,transparent 28%),radial-gradient(ellipse at 8% 38%,#bceee51f 0,transparent 26%)}
+.stat-card{border-top:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(100deg,var(--purple2),var(--accent-teal)) border-box;transition:transform .22s ease,box-shadow .22s ease}
+.stat-card:nth-child(2){background:linear-gradient(#fff,#fff) padding-box,linear-gradient(100deg,var(--accent-teal),#8bcb71) border-box}
+.stat-card:nth-child(3){background:linear-gradient(#fff,#fff) padding-box,linear-gradient(100deg,var(--accent-orange),var(--accent-coral)) border-box}
+.stat-card:nth-child(4){background:linear-gradient(#fff,#fff) padding-box,linear-gradient(100deg,var(--accent-blue),var(--purple2)) border-box}
+.stat-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px #34204f15}
+.stat-card:nth-child(2):after{background:#dff8f1}.stat-card:nth-child(3):after{background:#fff0df}.stat-card:nth-child(4):after{background:#e8efff}
+.dashboard-hero{background:radial-gradient(circle at 78% 40%,#ffca5740,transparent 27%),linear-gradient(112deg,#32146f 0%,#5426ad 48%,#176f80 100%)}
+.hero-primary{background:linear-gradient(110deg,#ffe36b,#ffbd45);box-shadow:0 6px 20px #ffcf4b35}
+.hero-secondary{backdrop-filter:blur(8px)}
+.module-card:nth-child(1) .module-icon{background:#fff0c7;color:#a66a00}
+.module-card:nth-child(2) .module-icon{background:#e8e0ff;color:#6539bc}
+.module-card:nth-child(3) .module-icon{background:#dff8f1;color:#128b79}
+.module-card:nth-child(4) .module-icon{background:#ffe7e3;color:#d35c50}
+.module-card{position:relative;overflow:hidden}
+.module-card:after{content:"";position:absolute;inset:auto -35px -55px auto;width:105px;height:105px;border-radius:50%;background:linear-gradient(135deg,#ffdc5230,#16b8a612);transition:transform .35s}
+.module-card:hover:after{transform:scale(1.7)}
+.outline-btn:hover,.secondary-btn:hover{border-color:#a58ad1;background:#f5f0ff;transform:translateY(-1px)}
+.nav-btn.active{background:linear-gradient(110deg,#ffe36b,#ffc94c);color:#32166c}
+.dashboard-note{background:linear-gradient(110deg,#fff8df,#fff1e8);border-color:#f3dba1}
+.pipeline-avatar{background:linear-gradient(135deg,#e9e0ff,#d7f7ef);color:#4d3491}
+.team-badge{background:linear-gradient(135deg,#eee6ff,#d9f5ed);color:#4d3491}
+.purse-bar i{background:linear-gradient(90deg,var(--accent-teal),#8acb74,var(--yellow))}
+@keyframes sgtPageEnter{from{opacity:0}to{opacity:1}}
+@keyframes sgtSidebarEnter{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:translateX(0)}}
+@keyframes sgtMainEnter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sgtHeaderEnter{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sgtCardEnter{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes sgtSectionEnter{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sgtLogoPop{0%{opacity:0;transform:rotate(-16deg) scale(.65)}75%{transform:rotate(4deg) scale(1.08)}100%{opacity:1;transform:rotate(0) scale(1)}}
+@keyframes sgtNavEnter{from{opacity:0;transform:translateX(-9px)}to{opacity:1;transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.app-shell,.sidebar,.main,.topbar,.stats-grid .stat-card,.panel,.dashboard-hero,.dashboard-quick,.auction-toolbar,.brand-mark,.nav-btn{animation:none!important;transition:none!important}.stat-card:hover,.module-card:hover{transform:none}}

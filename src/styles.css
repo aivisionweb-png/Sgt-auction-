@@ -345,3 +345,95 @@ footer{animation:sgtFade .8s .3s both}
 @keyframes starPulse{from{opacity:.45;transform:scale(.85)}to{opacity:1;transform:scale(1.15)}}
 @media(hover:none){.stat-card:hover,.module-card:hover,.team-card:hover,.panel:hover{transform:none;box-shadow:initial}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* SGT Premier League — electric blue, stadium navy and trophy gold */
+:root{--purple:#123f9d;--purple2:#1769ff;--yellow:#ffc928;--ink:#10244b;--muted:#7182a4;--line:#dce6f6}
+body{background:#f2f6ff;color:#10244b}
+.sidebar{background:linear-gradient(165deg,#071b49 0%,#0c347f 52%,#09265c 100%);box-shadow:8px 0 34px #071b4930}
+.sidebar:before{content:"";position:absolute;inset:auto -70px 8% -70px;height:230px;background:radial-gradient(ellipse,#1672ff30,transparent 70%);pointer-events:none}
+.brand-mark{background:linear-gradient(145deg,#ffe47a,#ffb800);color:#08275d;box-shadow:0 5px 20px #ffc92855}
+.brand b{color:#fff}
+.brand span{color:#b8d0ff}
+.side-label{color:#8fb4f8}
+.nav-btn{color:#d2e1ff}
+.nav-btn:hover{background:#ffffff15}
+.nav-btn.active{background:linear-gradient(110deg,#ffe27a,#ffbd19);color:#09265d;box-shadow:0 7px 22px #ffc9283d}
+.nav-btn.active em{background:#0d3d91;color:#fff}
+.version{color:#8caeea}
+.main{background:radial-gradient(ellipse at 95% 0%,#ffc92817,transparent 25%),radial-gradient(ellipse at 12% 42%,#2675ff0e,transparent 28%)}
+.topbar h1,.panel h2,.section-heading h2{color:#102958}
+.eyebrow{color:#5373ad}
+.subtitle{color:#7384a5}
+.status-pill,.live-tag{color:#1454bf}
+.outline-btn{border-color:#d5e1f4;color:#164ca8;background:#fff}
+.outline-btn:hover{border-color:#7ba8f2;background:#edf4ff}
+.stat-card,.panel,.module-card,.team-card{border-color:#dce6f6;box-shadow:0 7px 24px #123b7710}
+.stat-card strong,.module-card b,.pipeline-row strong{color:#102958}
+.stat-card:after{background:#fff0b5}
+.stats-grid .stat-card:nth-child(1){border-top:3px solid #1769ff}
+.stats-grid .stat-card:nth-child(2){border-top:3px solid #ffc928}
+.stats-grid .stat-card:nth-child(3){border-top:3px solid #ff7043}
+.stats-grid .stat-card:nth-child(4){border-top:3px solid #19b99a}
+.dashboard-hero{background:radial-gradient(circle at 78% 35%,#ffca383d,transparent 28%),linear-gradient(112deg,#071b49 0%,#1045a2 56%,#1670d5 100%);border:1px solid #245db5;box-shadow:0 15px 38px #0c347f2b}
+.hero-kicker{color:#ffe28b}
+.hero-copy h2{color:#fff}
+.hero-copy h2 em{color:#ffd34e}
+.hero-copy p{color:#d4e4ff}
+.hero-primary{background:linear-gradient(110deg,#ffe27a,#ffbd18);color:#08275d;box-shadow:0 8px 24px #ffc9283a}
+.hero-secondary{background:#ffffff14;border-color:#ffffff52;color:#fff}
+.orbit-ball{background:linear-gradient(145deg,#ffe27a,#ffb800);color:#0b347c;box-shadow:0 0 35px #ffc9285a}
+.orbit-ring{border-color:#ffffff42}
+.ring-two{border-color:#ffd34eaa}
+.orbit-star{color:#ffe17a}
+.module-card{background:linear-gradient(155deg,#fff,#f8fbff)}
+.module-card:nth-child(1) .module-icon{background:#e7f0ff;color:#1769ff}
+.module-card:nth-child(2) .module-icon{background:#fff3c8;color:#b78000}
+.module-card:nth-child(3) .module-icon{background:#ffe8df;color:#df5732}
+.module-card:nth-child(4) .module-icon{background:#def8f1;color:#0b9478}
+.module-card i,.text-btn,.select-btn{color:#145acb}
+.pipeline-avatar,.team-badge,.mini-avatar{background:linear-gradient(145deg,#e8f1ff,#d5e6ff);color:#124ca7}
+.pipeline-row button{background:#e9f1ff;color:#1556bc}
+.timeline-dot{background:#ffc928;box-shadow:0 0 0 4px #fff4cb}
+.dashboard-note{background:linear-gradient(110deg,#fff6d9,#edf5ff);border-color:#f0dda0}
+.dashboard-note>span{color:#c48a00}
+.dashboard-note b{color:#102958}
+.dashboard-note small{color:#6c7f9f}
+.auction-toolbar{border-color:#dce6f6;background:linear-gradient(110deg,#fff,#f7faff)}
+.draw-btn{background:linear-gradient(110deg,#ffe27a,#ffbd18);color:#09265d;box-shadow:0 6px 17px #ffc9284a}
+.draw-btn:hover{box-shadow:0 10px 25px #ffc92865}
+.player-stage{background:radial-gradient(circle at 85% 5%,#ffc92855,transparent 26%),linear-gradient(115deg,#071b49,#1045a2 58%,#1670d5);box-shadow:inset 0 1px #ffffff25,0 10px 24px #0a347a20}
+.player-stage:after{color:#ffffff0c}
+.player-avatar,.mini-avatar{background:linear-gradient(145deg,#ffe27a,#ffbd18);color:#09265d}
+.role-tag{background:#ffdc62;color:#09265d}
+.current-bid strong{color:#ffe078}
+.current-bid span,.current-bid small{color:#d8e7ff}
+.bid-btn,.primary-btn{background:linear-gradient(110deg,#1769ff,#0e4fcb);color:#fff;box-shadow:0 7px 18px #1769ff30}
+.bid-btn span{color:#ffe078}
+.sold-btn{background:linear-gradient(110deg,#19b98f,#0b9877);color:#fff}
+.unsold-btn{border-color:#ffb3a2;color:#c44732;background:#fff4f1}
+.empty-symbol{color:#1769ff;background:#e8f1ff}
+.select-btn,.text-btn{color:#145acb}
+.count{color:#1454bf;background:#eaf2ff}
+.queue-footer{background:#edf4ff;color:#1454bf}
+.fixed-value{background:#fff5d8;border-color:#f2dc94;color:#775600}
+.selection-backdrop{background:#04132de8}
+.selection-modal{border:1px solid #e4c55e;box-shadow:0 30px 100px #0009}
+.selection-head h2{color:#102958}
+.selection-list-head{color:#1454bf}
+.selection-stage{background:radial-gradient(ellipse at 50% 120%,#ffc928 0%,#f07828 17%,transparent 48%),linear-gradient(115deg,#061943,#1045a2 60%,#1670d5);border:1px solid #ffffff22}
+.selection-stage-label{color:#ffe28b}
+.selection-stage-price{color:#ffe28b}
+.selection-footer .draw-btn{background:linear-gradient(110deg,#ffe27a,#ffbd18);color:#09265d}
+.sound-toggle{min-width:104px}
+.sound-toggle[aria-pressed="true"]{border-color:#b5d0ff;background:#edf4ff;color:#1454bf}
+.sound-toggle[aria-pressed="false"]{color:#7b879e}
+.toast{background:#08275d;color:#fff;border:1px solid #ffc92866;box-shadow:0 12px 35px #071b4940}
+.table-scroll thead{background:#eaf2ff;color:#164b9c}
+.table-scroll tbody tr:hover{background:#edf4ff}
+.team-card{background:linear-gradient(145deg,#fff,#f5f9ff)}
+.purse-bar i{background:linear-gradient(90deg,#1769ff,#20b99a,#ffc928)}
+.history-block p{border-left:3px solid #ffc928;background:#f6f9ff}
+footer{color:#8291ad}
+footer span{color:#164b9c}
+@media(hover:hover){.module-card:hover,.team-card:hover{border-color:#a9c8fa;box-shadow:0 16px 34px #1454bf1a}}

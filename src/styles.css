@@ -609,3 +609,8 @@ hr{border-color:#efdfcf}
 .team-squad-heading span{font-weight:800;color:#bd6c35}
 @media(max-width:1100px){.top-actions{gap:7px}.tournament-switcher{max-width:160px}}
 @media(max-width:700px){.tournament-switcher{width:100%;max-width:none}.top-actions{width:100%;flex-wrap:wrap}.topbar{align-items:flex-start;flex-direction:column}}
+
+.squad-limit-setting{display:grid;gap:8px;padding:14px;margin:16px 0 18px;background:#fff3e8;border:1px solid #f0d6bf;border-radius:12px}
+.squad-limit-setting label{font-size:10px;font-weight:900;letter-spacing:1.1px;color:#a45e32}
+.squad-limit-setting select{width:100%;padding:11px 12px}
+.squad-limit-setting small{font-size:10px;line-height:1.5;color:#987d67}

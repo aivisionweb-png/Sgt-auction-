@@ -532,3 +532,68 @@ button:focus-visible{outline:3px solid #f7b080;outline-offset:2px}
 
 /* Team squad composition intelligence */
 .squad-intelligence{display:flex;flex-direction:column;gap:4px;margin:10px 0;padding:10px 11px;border-radius:8px;background:linear-gradient(110deg,#fff1e5,#fffaf5);border:1px solid #f1d5c1}.squad-intelligence>b{font-size:9px;letter-spacing:1px;color:#c6531c}.squad-intelligence>span{font-size:12px;font-weight:800;color:#33251e}.squad-intelligence>small{font-size:9px;color:#927967;letter-spacing:.5px}
+
+
+/* SGT Auction — warm orange, ivory and terracotta visual refresh */
+:root{
+  font-family:'DM Sans',sans-serif;
+  color:#493326;
+  background:#fff8ef;
+  font-synthesis:none;
+  text-rendering:optimizeLegibility;
+  --purple:#d97735;
+  --purple2:#ed9b58;
+  --yellow:#e6a05d;
+  --ink:#493326;
+  --muted:#927b69;
+  --line:#ead8c6;
+  --accent:#d97735;
+  --accent-soft:#fff0e2;
+}
+html,body{background:#fff8ef!important;color:#493326}
+body{background:radial-gradient(ellipse at 85% 0%,#ffead8 0,transparent 34%),#fff8ef!important}
+.app-shell{background:transparent;min-height:100vh}
+.sidebar{background:#fffdf9;border-right:1px solid #efdfcf;box-shadow:8px 0 28px #75431b0a;padding:28px 17px}
+.brand{padding-bottom:38px}
+.brand-mark{background:linear-gradient(145deg,#f0a466,#cf6b2e);color:#fff;border-radius:13px;box-shadow:0 5px 18px #d9773530}
+.brand b{color:#633b25;letter-spacing:1.5px}
+.brand span{color:#a18168}
+.side-label,.eyebrow{color:#bf6a32;letter-spacing:1.5px}
+.nav-btn{color:#806b5a;border-radius:10px;padding:13px 12px;transition:background .2s,color .2s}
+.nav-btn:hover{background:#fff0e2;color:#9a4e22}
+.nav-btn.active{background:linear-gradient(100deg,#dc7938,#eea263);color:#fff;box-shadow:0 7px 18px #d9773528}
+.nav-btn.active em{background:#fff3e8;color:#a95020}
+.nav-btn em{background:#f5e9dc;color:#8c6c54}
+.sidebar-bottom{color:#76533b}
+.sidebar-bottom p,.version{color:#a68b74}
+.main{padding:34px 42px 24px;max-width:1640px}
+.topbar{margin-bottom:28px;gap:18px}
+.topbar h1{color:#543824;font-size:32px;letter-spacing:-1.1px}
+.subtitle{color:#9b806a}
+.top-actions{gap:9px;flex-wrap:wrap}
+.status-pill,.live-tag{color:#b85e29}
+.status-pill i,.live-tag i{background:#4eaa75;box-shadow:0 0 10px #4eaa7540}
+.outline-btn{background:#fffdf9;border:1px solid #e9d5c1;color:#875b3d;border-radius:9px;padding:10px 13px}
+.outline-btn:hover{border-color:#dc8a4d;background:#fff3e8}
+.stats-grid{gap:14px;margin-bottom:20px}
+.stat-card,.panel{background:#fffdf9;border:1px solid #efdfcf;border-radius:16px;box-shadow:0 8px 24px #75431b0a}
+.stat-card{padding:19px}
+.stat-card h3,.stat-card .label{color:#9a806b}
+.stat-card strong,.stat-card b{color:#633d27}
+.panel{padding:22px}
+.panel h2,.panel h3,.section-title{color:#5c3b27}
+.card,.team-card,.player-card,.auction-card,.result-card{background:#fffdf9;border:1px solid #efdfcf;border-radius:14px;box-shadow:0 5px 18px #75431b0a}
+button,.primary-btn,.btn-primary,.action-btn{transition:all .18s ease}
+button.primary,.primary-btn,.btn-primary,.action-btn.primary{background:linear-gradient(110deg,#d97735,#eea263);border-color:#d97735;color:#fff;box-shadow:0 5px 14px #d9773528}
+button.primary:hover,.primary-btn:hover,.btn-primary:hover,.action-btn.primary:hover{filter:brightness(1.04);transform:translateY(-1px)}
+input,select,textarea{background:#fffefa!important;border:1px solid #e8d5c2!important;color:#503927!important;border-radius:9px}
+input::placeholder,textarea::placeholder{color:#b39b86}
+table{color:#5b412f}
+th{background:#fff1e5;color:#9d582e}
+td{border-color:#f0e2d5}
+tr:hover td{background:#fffaf5}
+.badge,.tag,.pill{border-radius:999px}
+.modal,.dialog,.dropdown-menu{background:#fffdf9;color:#503927;border:1px solid #ead8c6;box-shadow:0 20px 60px #5b321d24}
+hr{border-color:#efdfcf}
+@media(max-width:900px){.main{padding:24px 18px}.sidebar{padding:20px 12px}}
+@media(max-width:600px){.main{padding:18px 13px}.topbar h1{font-size:26px}.panel{padding:16px}}

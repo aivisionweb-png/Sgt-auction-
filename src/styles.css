@@ -597,3 +597,15 @@ tr:hover td{background:#fffaf5}
 hr{border-color:#efdfcf}
 @media(max-width:900px){.main{padding:24px 18px}.sidebar{padding:20px 12px}}
 @media(max-width:600px){.main{padding:18px 13px}.topbar h1{font-size:26px}.panel{padding:16px}}
+
+
+/* Tournament workspace controls */
+.tournament-switcher{max-width:210px;min-width:150px;background:#fffdf9!important;border:1px solid #e9d5c1!important;color:#875b3d!important;border-radius:9px;padding:10px 12px;font-size:11px;font-weight:800}
+.tournament-modal{max-width:540px}
+.tournament-form{display:grid;gap:10px;padding:8px 0 2px}
+.tournament-form label{font-size:10px;letter-spacing:1.2px;font-weight:900;color:#9b6038;margin-top:8px}
+.tournament-form input,.tournament-form select{width:100%;padding:13px 14px}
+.tournament-form small{color:#9b806a;font-size:11px;line-height:1.6;margin:2px 0 8px}
+.team-squad-heading span{font-weight:800;color:#bd6c35}
+@media(max-width:1100px){.top-actions{gap:7px}.tournament-switcher{max-width:160px}}
+@media(max-width:700px){.tournament-switcher{width:100%;max-width:none}.top-actions{width:100%;flex-wrap:wrap}.topbar{align-items:flex-start;flex-direction:column}}

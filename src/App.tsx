@@ -17,7 +17,7 @@ function loadWorkspace():Workspace{try{const raw=localStorage.getItem(WORKSPACE_
 function advanceRoundIfComplete(s:State):State{if(s.round!==1||s.activeId||s.players.some(p=>p.status==='available'))return s;const waiting=s.players.filter(p=>p.status==='unsold');if(!waiting.length)return s;return {...s,round:2,players:s.players.map(p=>p.status==='unsold'?{...p,status:'available'}:p),history:[...s.history,'ROUND 2 started · '+waiting.length+' unsold players returned to the random draw pool']};}
 export default function App(){
  const [workspace,setWorkspace]=useState<Workspace>(loadWorkspace);
- const currentTournament=workspace.tournaments.find(t=>t.id===workspace.activeTournamentId)||workspace.tournaments[0];
+ const currentTournament=workspace.tournaments.find(t=>t.id===workspace.activeTournamentId)||workspace.tournaments[0]||{id:'default',name:'Current Tournament',squadLimit:11,data:blank};
  const data=currentTournament?.data||blank;
  const setData=(next:State|((previous:State)=>State))=>setWorkspace(w=>({...w,tournaments:w.tournaments.map(t=>t.id===w.activeTournamentId?{...t,data:typeof next==='function'?(next as (previous:State)=>State)(t.data):next}:t)}));
  const [tournamentModal,setTournamentModal]=useState(false);
